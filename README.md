@@ -43,6 +43,9 @@ G40,high,yes,excellent,yes
 8) Click on edit button which shows buying table on weka.
 ### OUTPUT:
 
+<img width="352" height="306" alt="image" src="https://github.com/user-attachments/assets/b7fdad61-40db-4f7b-b08e-4a3d6f0c03e9" />
+
+
 
 ### Procedure for Association Rules:
 1) Open Start -> Programs -> Accessories -> Notepad
@@ -54,4 +57,9 @@ G40,high,yes,excellent,yes
 
 ### OUTPUT:
 
+<img width="691" height="782" alt="image" src="https://github.com/user-attachments/assets/dd693805-e0b5-4446-9f2f-22f5f4370a0a" />
+
+
 ### RESULT: 
+
+Thus the code executed and verified successfully
